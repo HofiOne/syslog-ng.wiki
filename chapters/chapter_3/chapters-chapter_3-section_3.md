@@ -167,7 +167,7 @@ You can generate nice and useful graphs with `heaptrack`. To do this, run pass t
 `-M` option to it. The massif-visualizer program can parse the output file and
 create diagrams like this:
 
-![Figure 1-1](images/massif_visualizer.png)
+![Figure 1-1](images-massif_visualizer.png)
 
 You can fine-tune the result with `--massif-threshold` and `--massif-detailed-freq`.
 
